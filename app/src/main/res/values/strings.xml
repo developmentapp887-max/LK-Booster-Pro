@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LK Booster</string>
+    <string name="splash_subtitle">Precision Audio Engine &amp; Offline Player</string>
+    <string name="tab_boost">Boost</string>
+    <string name="tab_equalizer">Equalizer</string>
+    <string name="total_volume">TOTAL VOLUME</string>
+    <string name="quick_levels">QUICK LEVELS</string>
+    <string name="deep_bass">DEEP BASS</string>
+    <string name="tap_to_pick_track">Tap to pick a local track</string>
+    <string name="presets_title">Presets</string>
+    <string name="nav_home">Boost &amp; Equalizer</string>
+    <string name="nav_library">Music Library</string>
+    <string name="nav_player">Now Playing</string>
+    <string name="nav_speed_pitch">Speed &amp; Pitch</string>
+    <string name="nav_playlists">Playlists &amp; Favorites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="edge_lighting">Edge lighting</string>
+    <string name="keep_running_bg">Keep running in background</string>
+    <string name="app_theme">App theme</string>
+    <string name="notification_style">Notification style</string>
+    <string name="permission_audio_title">Local Music Access Required</string>
+    <string name="permission_audio_desc">LK Booster scans audio files stored directly on your device so you can play, boost, and equalize your offline music without internet or an account.</string>
+    <string name="grant_permission">Allow Audio Access</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="rescan_library">Rescan Device Audio</string>
+    <string name="no_tracks_found">No local audio files found on this device.</string>
+    <string name="safe_listening_warning">High boost active (+gain). Keep volume comfortable to protect speakers and hearing.</string>
+</resources>

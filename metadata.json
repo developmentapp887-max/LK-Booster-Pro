@@ -1,0 +1,6 @@
+{
+  "name": "LK Booster",
+  "description": "Offline-first music player with volume booster, multi-band equalizer, bass & surround effects, speed & pitch controls, and local playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
